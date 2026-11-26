@@ -1,10 +1,10 @@
-version:  '3'
 services:
   python-tcc:
-      image: python:3.8
-      volumes:
-        - "./scripts:/scripts:rw"
-      container_name:   python_tcc
-      command: "/bin/bash"
-      stdin_open: true
-      tty: true
+    image: python:3.8
+    container_name: python_tcc
+    volumes:
+      - ".:/tcc:rw"
+    working_dir: /tcc
+    command: "/bin/bash"
+    stdin_open: true
+    tty: true

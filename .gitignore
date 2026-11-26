@@ -1,0 +1,12 @@
+# Dados (não versionados — ver data/README.md)
+data/*.csv
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# macOS
+.DS_Store

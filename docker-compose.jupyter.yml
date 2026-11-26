@@ -1,0 +1,9 @@
+services:
+  datascience-notebook:
+    image: jupyter/datascience-notebook
+    container_name: jupyter_notebook
+    volumes:
+      - ".:/home/jovyan/work:rw"
+    ports:
+      - "8888:8888"
+    command: "start-notebook.sh"
